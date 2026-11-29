@@ -15,7 +15,8 @@
     },
     {
       "id": "diffscope-bridge",
-      "icon": "/brand/diffscope-bridge-icon.svg"
+      "icon": "/brand/diffscope-bridge-icon.svg",
+      "repositoryUrl": "https://github.com/diffscope/diffscope-bridge"
     },
     {
       "id": "libresvip-cli",
